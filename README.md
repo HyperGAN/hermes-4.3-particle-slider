@@ -38,7 +38,7 @@ verified architecture facts and the decisions still open.
 ## Training
 
 Vibe judges native teacher replies, freezes the matched continuation
-positions, and uses Core 0.18.0 and stock **ParticleGAN 0.18.0**,
+positions, and uses Core 0.18.1 and stock **ParticleGAN 0.18.1**,
 preset `unified_v20`, to fit the distribution of continuous final-token
 hidden states. The joint2 critic reads each [candidate, target,
 neutral] triplet in one width-128 spectrally normalized encoder and
