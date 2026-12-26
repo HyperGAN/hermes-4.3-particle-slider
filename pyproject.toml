@@ -8,12 +8,13 @@ version = "0.0.1"
 description = "Particle Sliders for Hermes-4.3-36B (Seed-OSS dense 36B)"
 requires-python = ">=3.12"
 dependencies = [
-  "particlegan==0.17.0",
+  "particlegan==0.18.1",
   # Vibe's text-engine extra pins core; core comes from the pin below, so
-  # the rest of that extra is listed here. Same pins as qwen4-particle-slider.
-  "particle-sliders-vibe @ git+https://github.com/HyperGAN/particle-sliders.git@d19d573645001a4bdffebe933d79911319965d21#subdirectory=packages/particle-sliders-vibe",
-  "torch==2.13.0", "pillow>=13,<14", "safetensors==0.8.0", "accelerate==1.16.0",
-  "particle-sliders-core @ git+https://github.com/HyperGAN/particle-sliders.git@d19d573645001a4bdffebe933d79911319965d21#subdirectory=packages/particle-sliders-core",
+  # the rest of that extra is listed here. Torch is newer than the extra's
+  # 2.13.0: nothing is trained here yet, so no run depends on the older one.
+  "particle-sliders-vibe @ git+https://github.com/HyperGAN/particle-sliders.git@173af95a179139a791229c451ffcbcc7a5fff4aa#subdirectory=packages/particle-sliders-vibe",
+  "torch==2.16.0", "pillow>=13,<14", "safetensors==0.8.0", "accelerate==1.16.0",
+  "particle-sliders-core @ git+https://github.com/HyperGAN/particle-sliders.git@9e3a89867cf98109c0cc8e8ef7800449697bfdd9#subdirectory=packages/particle-sliders-core",
   # The checkpoint records transformers 4.55.0. Qwen4 pins a git revision
   # because its architecture support landed recently; the exact revision
   # carrying seed_oss for this repo is locked at identity qualification.

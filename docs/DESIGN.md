@@ -60,7 +60,7 @@ Open items the binding must settle, in order:
 
 ## Training
 
-ParticleGAN 0.17.0 and Particle Sliders Core 0.17.0 train on the
+ParticleGAN 0.18.1 and Particle Sliders Core 0.18.1 train on the
 native continuous-vector response with continuous penalties — the
 same recipe as Qwen4: the learner sees the neutral prompt, the
 teacher sees the style cue plus the same prompt and continuation
